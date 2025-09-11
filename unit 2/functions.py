@@ -26,5 +26,15 @@ def math():
       b = 30
       print("Here is your result! ")
       print(int(a)+ b)
+      #math()  
 
-      math()  
+
+
+
+# Create a function that will calculate 2 numbers with different arithmetic operators
+def calculate():
+   numx = input('please enter a number: ') 
+   numy = input('please enter another number: ')
+   print(numx, numy)
+
+calculate()
